@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+Hi, I'm Florian! I'm a Software Engineer at KNAPP AG with a background in Mechanical Engineering. 
+
+I'm currently studying Business Informatics and enjoy learning new technologies and improving my coding skills.
 <!--
 **schniere/schniere** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
